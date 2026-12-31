@@ -1,0 +1,21 @@
+map,strategy,seed,cubes_found,cubes_rescued,time_s,mapping_ended_s,collision_stops,position_rmse_mm,ended,log
+standard,map_first,100,3,3,203,66,10,38.6,all rescued,cube 3: rescued at 99s; cube 1: rescued at 118s; cube 2: could not reach cube at 162s; cube 2: rescued at 203s
+standard,map_first,101,3,3,201,75,0,24.2,all rescued,cube 1: rescued at 96s; cube 2: rescued at 152s; cube 3: rescued at 201s
+standard,map_first,102,3,2,508,33,0,68.2,stuck,cube 1: rescued at 55s; cube 2: could not reach cube at 62s; cube 2: could not reach cube at 90s; cube 3: rescued at 124s
+standard,map_first,103,3,1,166,92,2,25.0,could not get back,cube 1: rescued at 115s; cube 2: dropped on the way back at 166s
+standard,map_first,104,3,2,600,84,61,28.8,time ran out,cube 1: rescued at 112s; cube 2: rescued at 168s; cube 3: could not reach cube at 196s; cube 3: could not reach cube at 261s
+standard,rescue_first,100,3,3,216,,1,31.4,all rescued,cube 1: rescued at 31s; cube 3: rescued at 116s; cube 2: rescued at 216s
+standard,rescue_first,101,3,3,227,,0,54.9,all rescued,cube 1: rescued at 36s; cube 3: rescued at 134s; cube 2: rescued at 227s
+standard,rescue_first,102,3,3,176,,0,38.9,all rescued,cube 1: rescued at 29s; cube 3: rescued at 116s; cube 2: rescued at 176s
+standard,rescue_first,103,3,3,190,,0,23.6,all rescued,cube 1: rescued at 29s; cube 3: rescued at 91s; cube 2: rescued at 190s
+standard,rescue_first,104,3,3,239,,0,44.1,all rescued,cube 1: rescued at 31s; cube 3: rescued at 117s; cube 2: rescued at 239s
+hard,map_first,100,1,0,67,,1,13.0,stuck,
+hard,map_first,101,2,0,109,,0,12.0,stuck,
+hard,map_first,102,3,1,600,33,0,33.3,time ran out,cube 1: rescued at 60s; cube 2: could not reach cube at 60s; cube 2: could not reach cube at 60s; cube 3: could not reach cube at 87s; cube 3: could not reach cube at 87s
+hard,map_first,103,3,1,600,76,0,29.1,time ran out,cube 1: rescued at 97s; cube 2: could not reach cube at 97s; cube 2: could not reach cube at 97s; cube 3: could not reach cube at 149s; cube 3: could not reach cube at 149s
+hard,map_first,104,3,1,600,120,0,49.5,time ran out,cube 1: rescued at 140s; cube 2: could not reach cube at 140s; cube 2: could not reach cube at 140s; cube 3: could not reach cube at 153s; cube 3: could not reach cube at 190s
+hard,rescue_first,100,3,1,600,,0,52.9,time ran out,cube 1: rescued at 31s; cube 3: could not reach cube at 77s; cube 3: could not reach cube at 108s; cube 2: could not reach cube at 344s; cube 2: could not reach cube at 344s
+hard,rescue_first,101,3,1,600,,0,57.5,time ran out,cube 1: rescued at 36s; cube 3: could not reach cube at 176s; cube 3: could not reach cube at 176s; cube 2: could not reach cube at 579s; cube 2: could not reach cube at 579s
+hard,rescue_first,102,2,1,483,,1,58.9,stuck,cube 1: rescued at 29s; cube 3: could not reach cube at 114s; cube 3: could not reach cube at 136s
+hard,rescue_first,103,3,1,600,,2,53.6,time ran out,cube 1: rescued at 29s; cube 3: could not reach cube at 125s; cube 3: could not reach cube at 125s; cube 2: could not reach cube at 478s; cube 2: could not reach cube at 478s
+hard,rescue_first,104,3,1,600,,1,41.8,time ran out,cube 1: rescued at 31s; cube 3: could not reach cube at 143s; cube 3: could not reach cube at 143s; cube 2: could not reach cube at 192s; cube 2: could not reach cube at 192s
